@@ -1,3 +1,5 @@
+# THIS PROJECT IS NOW ARCHIVED AND NO LONGER SUPPORTED
+
 # Sample Programs in Every Language
 
 [![Build Status](https://github.com/TheRenegadeCoder/sample-programs/actions/workflows/test-suite.yml/badge.svg?branch=main)](https://github.com/TheRenegadeCoder/sample-programs/actions/workflows/test-suite.yml)
